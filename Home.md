@@ -1,1 +1,1 @@
-i will most likely never update this
+Beyond The Forgotten Ages is archived on the mod post for the current version.
